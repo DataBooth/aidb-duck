@@ -1,0 +1,14 @@
+[project]
+name = "aidb-duck"
+version = "0.1.0"
+description = "Offline analysis tool for the AI Incident Database (AIID) using DuckDB"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.4.0",
+    "httpx>=0.28.1",
+    "loguru>=0.7.3",
+    "pandas>=2.3.2",
+    "plotly>=6.3.0",
+    "streamlit>=1.49.1",
+]
